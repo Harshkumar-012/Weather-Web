@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;  
+    background: linear-gradient(135deg,#0F172A,#1E3A8A,#38BDF8);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 45px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.container {
+    width: 550px;
+    max-width: 95%;
+    margin: auto;
+    border-radius: 20px;
+    overflow: hidden;
+    background-image: url("https://res.cloudinary.com/y4czibgu/image/upload/v1785861573/weather_tbkevg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    height: 55px;
+    background: white;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.search-container input {
+    flex: 1;
+    height: 100%;
+    border: none;
+    outline: none;
+    padding: 0 20px;
+    font-size: 20px;
+}
+
+.search-container input::placeholder {
+    color: gray;
+    font-size: 18px;
+}
+
+.search-container img {
+    width: 60px;
+    height: 55px;
+    cursor: pointer;
+    padding: 10px;
+    transition: transform 0.3s ease;
+}
+
+.search-container img:hover {
+    transform: scale(1.1);
+}
+
+.main-container {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.city {
+    font-size: 55px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.temp {
+    font-size: 70px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.condi {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.feels {
+    font-size: 28px;
+}
+
+
+.box {
+    width: 550px;
+    max-width: 95%;
+    margin: 25px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.box  div {
+    flex: 1;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.box img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+
+
+
+.box p:first-of-type {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.box p:last-of-type {
+    font-size: 24px;
+    font-weight: bold;
+}
+.feels{
+    color: black;
+}
+
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+@media (max-width:500px){
+
+    body{
+        padding: 10px;
+    }
+
+    h1{
+        font-size: 32px;
+    }
+
+    .container{
+        width: auto;
+    }
+
+    .search-container{
+    height:50px;
+   }
+
+   .city{
+    font-size:38px;
+    }
+
+    .temp{
+        font-size:52px;
+    }
+
+    .condi{
+        font-size:26px;
+    }
+
+    .feels{
+        font-size:20px;
+    }
+
+
+
+    .main-container{
+        width: 550px;
+        max-width: 95%;
+        margin: 10px auto;
+    }
+
+    .box{
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 550px;
+        max-width: 95%;
+        
+    }
+
+}
+
+
+
